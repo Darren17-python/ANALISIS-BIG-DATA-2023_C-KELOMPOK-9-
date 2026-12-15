@@ -1,0 +1,7 @@
+# Data besar jangan di-commit (unduh manual, lihat README)
+data/*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
