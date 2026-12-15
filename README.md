@@ -1,6 +1,6 @@
 # Analisis Review Video Games Amazon (2023) dengan Hadoop, Spark, Kafka, dan Cassandra
 
-Proyek UAS mata kuliah Analisis Big Data, Program Studi S1 Sains Data, Universitas Negeri Surabaya.
+Proyek UAS mata kuliah Analisis Big Data, Program Studi S1 Sains Data, Universitas Negeri Surabaya
 
 Proyek ini membangun pipeline big data end-to-end di atas Docker Compose. Data review video game dari Amazon (4,6 juta baris) disimpan di HDFS dan diolah dengan Apache Spark. Sebagai jalur lanjutan, review juga dialirkan sebagai event ke Apache Kafka, diolah Spark Structured Streaming per jendela waktu, lalu ringkasannya disimpan di Apache Cassandra.
 
